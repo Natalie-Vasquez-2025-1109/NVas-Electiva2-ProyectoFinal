@@ -12,7 +12,7 @@ COPY app.py .
 COPY templates templates
 COPY static static
 
-RUN useradd --uid 10001 --no-create-home appuser
+RUN useradd --uid 10001 --create-home appuser
 USER appuser
 
 ARG APP_VERSION=local
