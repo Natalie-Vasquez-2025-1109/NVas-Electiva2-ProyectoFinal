@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Práctica final de DevOps: CI/CD con GitHub Actions, Docker Hub y Render.">
+  <title>{{ greeting }} · Práctica final DevOps</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Práctica final · CI/CD</span>
+    <h1>{{ greeting }}</h1>
+    <p class="lead">Una aplicación Flask que se prueba, se empaqueta en Docker y se publica sola cada vez que hago push a GitHub.</p>
+    <ol class="pipeline">
+      <li><strong>Código</strong><span>Python y Flask</span></li>
+      <li><strong>Pruebas</strong><span>pytest en Actions</span></li>
+      <li><strong>Imagen</strong><span>Docker Hub</span></li>
+      <li><strong>Producción</strong><span>Render</span></li>
+    </ol>
+    <footer>
+      <span>ITLA · DevOps</span>
+      <span class="version">versión {{ version }}</span>
+    </footer>
+  </main>
+</body>
+</html>
